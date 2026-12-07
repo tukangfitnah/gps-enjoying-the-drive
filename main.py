@@ -13,6 +13,7 @@ same bytes to /output/entry.txt.
 import os
 
 JOKE = "Turn around when possible. It has been possible for nine miles. I was enjoying the drive."
+# Punchline lands on the confession ("I was enjoying the drive"), not on the instruction.
 
 OUTPUT_PATH = "/output/entry.txt"
 
